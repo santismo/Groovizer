@@ -1,0 +1,6 @@
+build/
+.DS_Store
+*.component
+*.vst3
+*.aaxplugin
+*.log
